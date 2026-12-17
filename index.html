@@ -102,14 +102,14 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <img src="icono_nexo.png" alt="Logotipo de Nexo Widgets" class="logo">
 <h1>Política de Privacidad</h1>
 <p class="app"><strong>Nexo Widgets</strong></p>
-<p class="fecha">Última actualización: 21 de octubre de 2026</p>
+<p class="fecha">Última actualización: 17 de diciembre de 2026</p>
 </div>
 
 <div class="content">
 
 <h2>1. Información general</h2>
 <p>Esta Política de Privacidad explica qué información utiliza la aplicación móvil <strong>Nexo Widgets</strong>, desarrollada por <strong>akustom15</strong>, para qué la utiliza, con quién se comparte y cómo puedes eliminarla.</p>
-<p>Nexo Widgets ofrece widgets para la pantalla de inicio de Android: reloj, fecha y calendario, tiempo, batería, música, dispositivos, alarmas, contactos, fotos y carpetas de aplicaciones, además de un catálogo de fondos de pantalla. <strong>No necesitas crear ninguna cuenta</strong> para usarla.</p>
+<p>Nexo Widgets ofrece widgets para la pantalla de inicio de Android: reloj, fecha y calendario, tiempo, batería, actividad física, música, dispositivos, alarmas, contactos, fotos y carpetas de aplicaciones, además de un catálogo de fondos de pantalla. <strong>No necesitas crear ninguna cuenta</strong> para usarla.</p>
 
 <div class="resumen">
 <p><strong>En resumen</strong></p>
@@ -134,7 +134,7 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <tr>
 <td><strong>Ubicación aproximada</strong> (latitud y longitud)
 <p>Solo si concedes el permiso de ubicación y usas un widget del tiempo. Es ubicación <em>aproximada</em>, no la precisa del GPS, y nunca se solicita en segundo plano.</p></td>
-<td>Se envía a <strong>Open-Meteo</strong> (api.open-meteo.com) para obtener el tiempo actual y el pronóstico de tu zona. No la almacenamos ni la vinculamos a ti. Puedes usar la aplicación sin conceder este permiso; solo los widgets del tiempo dejarán de mostrar datos.</td>
+<td>Se envía a <strong>Open-Meteo</strong> (api.open-meteo.com) para obtener el tiempo actual y el pronóstico de tu zona. No la almacenamos ni la vinculamos a ti. Para mostrar el nombre de tu ciudad, la app consulta también el <strong>servicio de geolocalización de Android</strong>, que en la mayoría de teléfonos presta Google. Puedes usar la aplicación sin conceder este permiso; solo los widgets del tiempo dejarán de mostrar datos.</td>
 </tr>
 <tr>
 <td><strong>Identificador de instalación y token de notificaciones</strong>
@@ -158,8 +158,9 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <p>Para funcionar, algunos widgets necesitan información de tu teléfono. Toda esta información <strong>se procesa localmente y nunca sale de tu dispositivo</strong>:</p>
 <ul>
 <li><strong>Calendario:</strong> se leen tus eventos para mostrarlos en los widgets de fecha y calendario.</li>
+<li><strong>Actividad física:</strong> si concedes el permiso de actividad física, los widgets de actividad leen el podómetro del teléfono para mostrar los pasos del día y calcular una distancia y unas calorías aproximadas. Los pasos se procesan y guardan solo en tu dispositivo: no se envían a nuestros servidores ni a terceros. Estas cifras son estimaciones y no tienen finalidad médica.</li>
 <li><strong>Contactos:</strong> cuando eliges un contacto para un widget, el selector de Android nos entrega <em>solo ese contacto</em>. Guardamos su nombre y su número en el almacenamiento privado de la app para mostrarlo y poder llamarle o escribirle desde el widget. No tenemos acceso al resto de tu agenda.</li>
-<li><strong>Fotos:</strong> para los widgets de fotos usamos el selector de fotos de Android, que solo nos entrega la imagen concreta que eliges. Guardamos una copia recortada en el almacenamiento privado de la app. No tenemos acceso al resto de tu galería.</li>
+<li><strong>Fotos:</strong> para los widgets de fotos y para tu foto de perfil en los paneles de bienvenida usamos el selector de fotos de Android, que solo nos entrega la imagen concreta que eliges. Guardamos una copia recortada en el almacenamiento privado de la app. No tenemos acceso al resto de tu galería.</li>
 <li><strong>Música en reproducción:</strong> el título, el artista, la carátula y el estado de la canción que está sonando, para mostrarlos y controlarlos desde los widgets de música (ver sección 4).</li>
 <li><strong>Accesorios Bluetooth:</strong> el nombre y el nivel de batería de los auriculares u otros accesorios conectados, para los widgets de dispositivos.</li>
 <li><strong>Batería, alarmas y estado del teléfono:</strong> el nivel de carga, la próxima alarma programada y datos similares que muestran los widgets.</li>
@@ -181,6 +182,7 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <li><strong>Ubicación aproximada:</strong> para los widgets del tiempo. Es opcional y nunca se usa en segundo plano.</li>
 <li><strong>Calendario:</strong> para los widgets de fecha y calendario. Es opcional.</li>
 <li><strong>Dispositivos cercanos (Bluetooth):</strong> para leer el nombre y la batería de los accesorios conectados. Es opcional.</li>
+<li><strong>Actividad física:</strong> para los widgets de pasos y actividad. Es opcional.</li>
 <li><strong>Notificaciones:</strong> para enviarte avisos sobre novedades de la aplicación.</li>
 <li><strong>Alarmas exactas e inicio automático:</strong> para que los widgets de reloj, fecha y batería se actualicen puntualmente, también después de reiniciar el teléfono.</li>
 <li><strong>Servicio en primer plano:</strong> para mantener los widgets actualizados en los teléfonos que detienen las tareas en segundo plano. No descarga nada ni registra tu actividad.</li>
@@ -197,6 +199,7 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <li>No vende ni comparte tus datos con terceros para sus propios fines.</li>
 <li>No lee el contenido de tus notificaciones ni tus mensajes.</li>
 <li>No accede a tu ubicación en segundo plano.</li>
+<li>No envía tus pasos ni ningún otro dato de actividad física fuera del teléfono.</li>
 <li>No ve tus datos de pago (ver sección 8).</li>
 </ul>
 
@@ -217,6 +220,7 @@ td p { margin: 4px 0 0; font-size: 14px; }
 <p>La aplicación se apoya en estos servicios de terceros, únicamente para lo descrito en la sección 2:</p>
 <ul>
 <li><strong>Open-Meteo:</strong> datos meteorológicos para los widgets del tiempo.</li>
+<li><strong>Servicio de geolocalización de Android</strong> (normalmente de Google): el nombre de la ciudad que muestran los widgets del tiempo.</li>
 <li><strong>Google Firebase Cloud Messaging:</strong> envío de notificaciones.</li>
 <li><strong>GitHub</strong> e <strong>images.weserv.nl:</strong> alojamiento y redimensionado de las imágenes del catálogo de fondos de pantalla.</li>
 <li><strong>Google Play:</strong> distribución de la aplicación y gestión de las compras.</li>
